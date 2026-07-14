@@ -1,0 +1,40 @@
+# ROM and save files — never distribute these
+*.vb
+*.srm
+*.sav
+
+# Libretro core binary — download separately (see README)
+*.dll
+*.so
+*.dylib
+
+# Local config (contains your ROM path / key bindings) — generated at runtime
+config.txt
+controls.txt
+
+# Build artifacts
+build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.exe
+*.obj
+*.o
+
+# Debug / temp output
+debug.txt
+debug.log
+out.txt
+*.log
+
+# Distribution folder + packaged zip — attached to GitHub Releases, not committed
+release/
+*.zip
+
+# IDE / OS
+.vs/
+.vscode/settings.json
+*.user
+desktop.ini
+Thumbs.db

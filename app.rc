@@ -1,0 +1,2 @@
+/* Windows resource script: sets the application icon for the .exe */
+IDI_ICON1 ICON "favicon.ico"
