@@ -75,6 +75,16 @@ select an action and press Enter, then press the new key. Bindings are saved to
 
 Palettes live in `palettes/Custom/` and `palettes/SGB/`. Each `.slangp` file defines four RGB colors corresponding to the four VB brightness levels. Copy and edit any existing file to create your own.
 
+The `.slangp` palettes are compatible with standard emulators (RetroArch / Mednafen
+VB), so you can load them elsewhere too:
+
+- **Palette collection** (ready to load in emulators): [IgnacioLeivaP/Virtual-boy-colorize](https://github.com/IgnacioLeivaP/Virtual-boy-colorize)
+- **Palette editor / gallery** (browse and create your own): [virtualboypalettes.pages.dev](https://virtualboypalettes.pages.dev/)
+
+## Related projects
+
+- **Nintendo Switch port** of this player: [IgnacioLeivaP/VB-Wario-land-Switch](https://github.com/IgnacioLeivaP/VB-Wario-land-Switch)
+
 ## Project structure
 
 ```
